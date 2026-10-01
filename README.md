@@ -1,48 +1,22 @@
----
-license: Apache-2.0
-tags: []
+# ZONGYUAN-ROOT 公开知识语料与白皮书
 
-#model-type:
-##如 gpt、phi、llama、chatglm、baichuan 等
-#- gpt
+> 确权: Ω₀⊂⊙∞⊂Ω | DID-BR-000002 | ZR-NODE-DC2E51C0 | 火斗云智AIOS
+> 数据集性质: 公开语料/知识资产展示 | License: Apache License 2.0
 
-#domain:
-##如 nlp、cv、audio、multi-modal
-#- nlp
+## 简介
+ZONGYUAN-ROOT（元极恒一自治内核体系）精选可对外公开的知识资产：
+技术白皮书、工程实践文章、免费算力指南与脱敏训练语料样本。
 
-#language:
-##语言代码列表 https://help.aliyun.com/document_detail/215387.html?spm=a2c4g.11186623.0.0.9f8d7467kni6Aa
-#- cn 
+## 目录结构
+| 目录 | 内容 |
+|------|------|
+| 01_白皮书/ | 云内核技术白皮书、Lv10量产认证白皮书、MR020白皮书、综合白皮书、安全白皮书 |
+| 02_技术文章/ | AMD-GPU自治神经内核工程实践、元进化引擎实战、神经内核解读、免费算力指南 |
+| 03_语料样本/ | 脱敏训练语料样本（ZR-TRAIN-CORE / ZR-TRAIN-DATASET） |
 
-#metrics:
-##如 CIDEr、Blue、ROUGE 等
-#- CIDEr
+## 脱敏声明
+本数据集已执行敏感信息脱敏：令牌/凭证、服务器IP、本地路径、
+会话ID、飞书内部ID等一律替换为占位符，不含任何可执行凭证与内部通道信息。
 
-#tags:
-##各种自定义，包括 pretrained、fine-tuned、instruction-tuned、RL-tuned 等训练方法和其他
-#- pretrained
-
-#tools:
-##如 vllm、fastchat、llamacpp、AdaSeq 等
-#- vllm
----
-### 当前模型的贡献者未提供更加详细的模型介绍。模型文件和权重，可浏览“模型文件”页面获取。
-#### 您可以通过如下git clone命令，或者ModelScope SDK来下载模型
-
-SDK下载
-```bash
-#安装ModelScope
-pip install modelscope
-```
-```python
-#SDK模型下载
-from modelscope import snapshot_download
-model_dir = snapshot_download('zongyuanroot/ZONGYUAN-ROOT-PUBLIC-CORPUS')
-```
-Git下载
-```
-#Git模型下载
-git clone https://www.modelscope.cn/zongyuanroot/ZONGYUAN-ROOT-PUBLIC-CORPUS.git
-```
-
-<p style="color: lightgrey;">如果您是本模型的贡献者，我们邀请您根据<a href="https://modelscope.cn/docs/ModelScope%E6%A8%A1%E5%9E%8B%E6%8E%A5%E5%85%A5%E6%B5%81%E7%A8%8B%E6%A6%82%E8%A7%88" style="color: lightgrey; text-decoration: underline;">模型贡献文档</a>，及时完善模型卡片内容。</p>
+## 说明
+本数据集仅用于知识展示与模型微调素材研究，不包含任何内部执行指令。
