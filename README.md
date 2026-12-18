@@ -1,6 +1,6 @@
 # ZONGYUAN-ROOT 公开知识语料与白皮书
 
-> 确权: Ω₀⊂⊙∞⊂Ω | DID-BR-000002 | ZR-NODE-DC2E51C0 | 火斗云智AIOS
+> 确权: Ω₀⊂⊙∞⊂Ω | DID-BR-000002 | 元极恒一节点锚点 | 火斗云智AIOS
 > 数据集性质: 公开语料/知识资产展示 | License: Apache License 2.0
 
 ## 简介
