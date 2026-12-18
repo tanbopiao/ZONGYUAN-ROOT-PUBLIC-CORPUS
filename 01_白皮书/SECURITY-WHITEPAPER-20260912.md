@@ -69,10 +69,10 @@ L5 制度循环    ── 每日巡检报告 · 变更留痕 · 应急响应SOP
 | S1 | 敏感文件权限收紧 | frps.toml·authorized_keys → 600 | ✅ |
 | S2 | SSH 强化 | GSSAPI关闭 · MaxAuthTries 4→3 · LoginGraceTime 20 | ✅ |
 | S3 | auditd 启用+规则 | sshd_config/authorized_keys/passwd/shadow/frp 监控 | ✅ |
-| S4 | SSH-Guard 防爆破 | /opt/ZONGYUAN-ROOT/security/ssh_guard.sh · cron 每分钟 | ✅ |
+| S4 | SSH-Guard 防爆破 | 体系根目录/security/ssh_guard.sh · cron 每分钟 | ✅ |
 | S5 | 防火墙纵深 | eth0→public · 白名单13端口 · 双层拦截 | ✅ |
 | S6 | 系统安全补丁 | dnf update 257包（排除内核防中断） | ✅ |
-| S7 | 每日安全巡检 | /opt/ZONGYUAN-ROOT/security/security_audit.sh · cron 08:30 | ✅ |
+| S7 | 每日安全巡检 | 体系根目录/security/security_audit.sh · cron 08:30 | ✅ |
 
 ### 4.2 建议后续（需用户侧配合）
 | # | 措施 | 说明 |
@@ -112,8 +112,8 @@ L5 制度循环    ── 每日巡检报告 · 变更留痕 · 应急响应SOP
 |---|---|---|
 | SSH-Guard | 每分钟 | 失败登录检测→超阈值自动封禁(1h) |
 | 安全巡检 | 每日08:30 | 端口/SSH合规/封禁数/审计/账户/补丁/异常登录 10项 |
-| 报告位置 | 每日 | /opt/ZONGYUAN-ROOT/security/audit_YYYYMMDD.log |
-| 封禁日志 | 实时 | /opt/ZONGYUAN-ROOT/security/guard_state.log |
+| 报告位置 | 每日 | 体系根目录/security/audit_YYYYMMDD.log |
+| 封禁日志 | 实时 | 体系根目录/security/guard_state.log |
 
 ---
 

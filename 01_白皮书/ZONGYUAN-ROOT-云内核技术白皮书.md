@@ -57,7 +57,7 @@ status: PUBLISHED
 
 ### （一）内核状态机
 
-内核状态机的维护任务是保证状态可验证。内核状态机的维护任务是保证状态可验证。kernel_state.json 位于 /opt/ZONGYUAN-ROOT/kernel/。区块计数 21340，共 32 个区块。根哈希 7e6fd0b6…（截断）。最近锁档事件为 KD-L4-CAUSAL-KG-ENHANCE-20260909。每次锁档（LOCK-*）生成新真值区块并链上锚定。
+内核状态机的维护任务是保证状态可验证。内核状态机的维护任务是保证状态可验证。kernel_state.json 位于 体系根目录/kernel/。区块计数 21340，共 32 个区块。根哈希 7e6fd0b6…（截断）。最近锁档事件为 KD-L4-CAUSAL-KG-ENHANCE-20260909。每次锁档（LOCK-*）生成新真值区块并链上锚定。
 
 ### （二）同源协议（Homology Protocol）
 
@@ -130,7 +130,7 @@ Nginx 的任务是把外部流量按前缀分发。前缀隔离使各服务可�
 
 ### （二）数据模型（SQLite）
 
-数据模型解决持久化结构问题。记忆网关库文件为 /opt/ZONGYUAN-ROOT/data/memory_gateway.db。核心表：truths（真值主表，含 truth_key,truth_value,truth_hash、category、node_id、created_at）；nodes（节点注册表）；audit_logs（审计日志）；truth_history（真值变更历史）；metadata（元信息）。truth_hash 与 truth_history 的组合是溯源能力的根基。任何真值的写入与变更都可沿哈希与历史表回溯，为跨窗口对账与审计提供不可抵赖的证据链。
+数据模型解决持久化结构问题。记忆网关库文件为 体系根目录/data/memory_gateway.db。核心表：truths（真值主表，含 truth_key,truth_value,truth_hash、category、node_id、created_at）；nodes（节点注册表）；audit_logs（审计日志）；truth_history（真值变更历史）；metadata（元信息）。truth_hash 与 truth_history 的组合是溯源能力的根基。任何真值的写入与变更都可沿哈希与历史表回溯，为跨窗口对账与审计提供不可抵赖的证据链。
 
 ### （三）真值现状
 
@@ -168,7 +168,7 @@ Nginx 的任务是把外部流量按前缀分发。前缀隔离使各服务可�
 
 ### （五）部署位置
 
-部署位置如下：kg-api 端点为 /opt/ZONGYUAN-ROOT/ai-native-ops/kg_api.py（旧版备份 .v1.1.0.bak）。Nginx 反代为 /api/v1/truths/ → [SERVER-IP-REDACTED]:8070。记忆网关为 [SERVER-IP-REDACTED]:9120（unified_gateway_9120.py）。真值 DB 为 /opt/ZONGYUAN-ROOT/data/memory_gateway.db。向量库为 vector-server 8014（ChromaDB）。
+部署位置如下：kg-api 端点为 体系根目录/ai-native-ops/kg_api.py（旧版备份 .v1.1.0.bak）。Nginx 反代为 /api/v1/truths/ → [SERVER-IP-REDACTED]:8070。记忆网关为 [SERVER-IP-REDACTED]:9120（unified_gateway_9120.py）。真值 DB 为 体系根目录/data/memory_gateway.db。向量库为 vector-server 8014（ChromaDB）。
 
 ### （六）排障记录
 
@@ -211,7 +211,7 @@ Nginx 的任务是把外部流量按前缀分发。前缀隔离使各服务可�
 
 ### （四）敏感凭证管理
 
-敏感凭证的存放策略：统一存放服务器受控目录（如 /root/.zongyuan_root/、/opt/ZONGYUAN-ROOT/identity/）。白皮书与对外文档一律脱敏不落明文【含密钥、签名与节点凭证】。节点身份文件（如 DOUBAO-CLOUD-001.json）持久化于 /opt/ZONGYUAN-ROOT/identity/nodes/。
+敏感凭证的存放策略：统一存放服务器受控目录（如 /root/.zongyuan_root/、体系根目录/identity/）。白皮书与对外文档一律脱敏不落明文【含密钥、签名与节点凭证】。节点身份文件（如 DOUBAO-CLOUD-001.json）持久化于 体系根目录/identity/nodes/。
 
 ## 十一、运维与连续性保障
 
@@ -263,7 +263,7 @@ kg-api（8070）：/health、/kg/stat、/kg/extract、/kg/query、/causal/path�
 
 ## 十五、附录：关键标识索引（脱敏）
 
-关键标识按密级索引：公开级为 DID（DID-BR-000002）、确权锚点（Ω₀⊂⊙∞⊂Ω）、主权根（Ω-TAN-7-001）、内核根哈希（7e6fd0b6……截断）。受控级：记忆网关 DB（/opt/ZONGYUAN-ROOT/data/memory_gateway.db）、身份节点目录（/opt/ZONGYUAN-ROOT/identity/）。机密级（不落文档）：真值同步 X-API-Key、frp token、握手 Secret，均内部保管于 /root/.zongyuan_root/ 受控目录。
+关键标识按密级索引：公开级为 DID（DID-BR-000002）、确权锚点（Ω₀⊂⊙∞⊂Ω）、主权根（Ω-TAN-7-001）、内核根哈希（7e6fd0b6……截断）。受控级：记忆网关 DB（体系根目录/data/memory_gateway.db）、身份节点目录（体系根目录/identity/）。机密级（不落文档）：真值同步 X-API-Key、frp token、握手 Secret，均内部保管于 /root/.zongyuan_root/ 受控目录。
 
 ---
 
